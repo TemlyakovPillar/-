@@ -1,40 +1,21 @@
 ﻿using System.Data;
 using System.Diagnostics.Tracing;
 using System.IO;
+using System.Security.Cryptography;
 namespace pis_laba_1
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            List<DateFile> allMyFile = new List<DateFile>();
 
             string path = "C:\\Users\\Book\\source\\repos\\-\\git_for_l1\\pis_laba_1\\pis_laba_1\\file.txt";
-            foreach (string line in File.ReadLines(path))
-            {
-                DateFile file = new DateFile();
-                string[] parts = line.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-                foreach (string part in parts)
-                {
-                    if (int.TryParse(part, out int parsedSize))
-                        file.sizeFile = parsedSize;
-                    else if (DateTime.TryParse(part, out DateTime parsDate))
-                        file.timeCreatedFile = parsDate;
-                    else
-                        file.fileName = part;
-                }
-                allMyFile.Add(file);
-            }
 
-            void f(List<DateFile> allFile, DateTime from, DateTime to)
-            {
-                List<DateFile> filesForDel = new List<DateFile>();
-                for (int i = 0; i < allFile.Count; i++)
-                {
-                    if (allFile[i].timeCreatedFile >= from & allFile[i].timeCreatedFile <= to)
-                        filesForDel.Add(allFile[i]);
-                }
+            DateFiles dateFiles = new DateFiles();
+            FileParse fileParse = new FileParse(dateFiles);
+            UI ui = new UI(dateFiles);
 
+<<<<<<< Updated upstream
                 for (int i = 0; i < filesForDel.Count; i++)
                 {
                     allFile.Remove(filesForDel[i]);
@@ -145,32 +126,13 @@ namespace pis_laba_1
                         return;
                 }
             }
+=======
+            fileParse.parsingOfFile(path);
+            ui.rendring();
+>>>>>>> Stashed changes
         }
 
     }
-
-
-    class DateFile
-    {
-        private string _fileName;
-        public string fileName
-        {
-            get => _fileName;
-            set
-            {
-                if (_fileName == value) return;
-                _fileName = value;
-            }
-        }
-        public DateTime timeCreatedFile { get; set; } 
-
-        public int sizeFile { get; set; }
-        public void parsWithFile(string parsFileName, int parsFileSize, DateTime parsTimeCreatedFile)
-        {
-            _fileName = parsFileName;
-            sizeFile = parsFileSize;
-            timeCreatedFile = parsTimeCreatedFile;
-        }
-    }
-
 }
+
+
