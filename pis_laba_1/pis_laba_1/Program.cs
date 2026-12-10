@@ -15,7 +15,11 @@ namespace pis_laba_1
         static void Main(string[] args)
         {
 
-            string path = "C:\\Users\\Book\\source\\repos\\-\\git_for_l1\\pis_laba_1\\pis_laba_1\\file.txt";
+            string path = Path.Combine(AppContext.BaseDirectory,"file.txt");
+if (!File.Exists(path))
+{
+    path = "file.txt";
+}
 
             DateFiles dataGraph = new DateFiles();
 
