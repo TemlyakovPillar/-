@@ -1,0 +1,356 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "C:/Users/Book/source/repos/-/git_for_l1",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "INSTALL.md",
+      "output": {
+        ".html": {
+          "relative_path": "INSTALL.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "README.md",
+      "output": {
+        ".html": {
+          "relative_path": "README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ModulesTests.FileParseTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ModulesTests.FileParseTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ModulesTests.FileParseTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ModulesTests.UtilitesTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ModulesTests.UtilitesTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ModulesTests.UtilitesTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ModulesTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ModulesTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ModulesTests",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/UI.AppState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/UI.AppState.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UI.AppState",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/UI.MI_DelimitationOfPeriod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/UI.MI_DelimitationOfPeriod.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UI.MI_DelimitationOfPeriod",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/UI.MI_GetListFiles.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/UI.MI_GetListFiles.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UI.MI_GetListFiles",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/UI.MI_ProgramСоmpletion.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/UI.MI_ProgramСоmpletion.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UI.MI_ProgramСоmpletion",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/UI.MenuItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/UI.MenuItem.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UI.MenuItem",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/UI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/UI.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UI",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.BL.FileParse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.BL.FileParse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.BL.FileParse",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.BL.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.BL.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.BL",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.Data.DateFiles.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.Data.DateFiles.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.Data.DateFiles",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.Data.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.Data.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.Data",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.DateFile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.DateFile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.DateFile",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.DateImageFile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.DateImageFile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.DateImageFile",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.DateVideoFile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.DateVideoFile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.DateVideoFile",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.Program.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.Program.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.Program",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.UI.ConsoleUI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.UI.ConsoleUI.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.UI.ConsoleUI",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.UI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.UI.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1.UI",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/pis_laba_1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/pis_laba_1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "pis_laba_1",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

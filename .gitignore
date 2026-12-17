@@ -10,4 +10,3 @@ publish/
 *.sln.docstates
 TestResults/
 *.diagsession
-_site/

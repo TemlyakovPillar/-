@@ -1,0 +1,117 @@
+{
+  "INSTALL.html": {
+    "href": "INSTALL.html",
+    "title": "| Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Инструкция по запуску, тестированию и сборке (INSTALL.md) Требования .NET 10.0 SDK — для запуска проекта и модульных тестов. Visual Studio с компонентом «Разработка классических приложений на C++» — для Native AOT компиляции в нативный .exe. Все команды выполняются в терминале из корневой папки репозитория. 1. Запуск приложения dotnet run --project pis_laba_1/pis_laba_1/pis_laba_1.csproj 2. Запуск модульных тестов dotnet test pis_laba_1/pis_laba_1.slnx 3. Сборка и компиляция в автономный .exe (Native AOT) Обычная сборка решения: dotnet build pis_laba_1/pis_laba_1.slnx -c Release Компиляция одной командой в нативный .exe (Native AOT) для всех 64-разрядных Windows (работает без установленного .NET): dotnet publish pis_laba_1/pis_laba_1/pis_laba_1.csproj -c Release -r win-x64 -p:PublishAot=true Путь к готовому .exe: pis_laba_1/pis_laba_1/bin/Release/net10.0/win-x64/publish/pis_laba_1.exe 4. Автоматическая генерация документации (DocFX) Установка генератора (однократно): dotnet tool install -g docfx Сборка документации и запуск локального веб-сервера просмотра: docfx docfx.json --serve"
+  },
+  "README.html": {
+    "href": "README.html",
+    "title": "| Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Менеджер метаданных файлов Автор: Темляков Егор, группа КИ25-20б Консольное приложение на C# (.NET 10.0) с многослойной архитектурой для чтения, парсинга, хранения в памяти и управления записями о файлах различных типов из текстового источника (file.txt)."
+  },
+  "api/ModulesTests.FileParseTests.html": {
+    "href": "api/ModulesTests.FileParseTests.html",
+    "title": "Class FileParseTests | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class FileParseTests Namespace ModulesTests Assembly ModulesTests.dll public class FileParseTests : IDisposable Inheritance object FileParseTests Implements IDisposable Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors FileParseTests() public FileParseTests() Methods CreatingFileClassicRecord_NegativeSize_StoredAsIS(string) [Theory] [InlineData(new object[] { \"-100\" })] public void CreatingFileClassicRecord_NegativeSize_StoredAsIS(string syze) Parameters syze string CreatingFileVideoRecord_ExtremeFps_StoredAsIs(int) [Theory] [InlineData(new object[] { 2147483647 })] public void CreatingFileVideoRecord_ExtremeFps_StoredAsIs(int fps) Parameters fps int Dispose() Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. public void Dispose() ParsingOfFile_NoValidLine_NoErrors(params string[]) [Theory] [InlineData(new object[] { \"\\t\" })] [InlineData(new object[] { \"\", \" \", \"\\t\" })] public void ParsingOfFile_NoValidLine_NoErrors(params string[] lines) Parameters lines string[] ParsingOfFile_ValidLine_NoErrors() [Fact] public void ParsingOfFile_ValidLine_NoErrors() SendErrorsToUi_NoErrorsElement_NotReturnNull() [Fact] public void SendErrorsToUi_NoErrorsElement_NotReturnNull() WriteLines(params string[]) public void WriteLines(params string[] lines) Parameters lines string[]"
+  },
+  "api/ModulesTests.UtilitesTests.html": {
+    "href": "api/ModulesTests.UtilitesTests.html",
+    "title": "Class UtilitesTests | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class UtilitesTests Namespace ModulesTests Assembly ModulesTests.dll public class UtilitesTests Inheritance object UtilitesTests Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Methods DeterminationOfRemovalPeriod_NonNumericInput_ThrowsWrappedException(string, string) [Theory] [InlineData(new object[] { \"abc\", \"2\" })] [InlineData(new object[] { \"\", \"2\" })] [InlineData(new object[] { \"\", \"abc\" })] public void DeterminationOfRemovalPeriod_NonNumericInput_ThrowsWrappedException(string badFrom, string badTo) Parameters badFrom string badTo string DeterminationOfRemovalPeriod_OutofRangeInput_ThrowsIOException(string, string) [Theory] [InlineData(new object[] { \"99\", \"2\" })] [InlineData(new object[] { \"2\", \"99\" })] [InlineData(new object[] { \"-5\", \"2\" })] public void DeterminationOfRemovalPeriod_OutofRangeInput_ThrowsIOException(string badFrom, string badTo) Parameters badFrom string badTo string DeterminationOfRemovalPeriod_ValidInput_ReturnsCorrectDates() [Fact] public void DeterminationOfRemovalPeriod_ValidInput_ReturnsCorrectDates()"
+  },
+  "api/ModulesTests.html": {
+    "href": "api/ModulesTests.html",
+    "title": "Namespace ModulesTests | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Namespace ModulesTests Classes FileParseTests UtilitesTests"
+  },
+  "api/UI.AppState.html": {
+    "href": "api/UI.AppState.html",
+    "title": "Class AppState | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class AppState Namespace UI Assembly UI.dll public class AppState Inheritance object AppState Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Properties continuationSign public bool continuationSign { get; set; } Property Value bool"
+  },
+  "api/UI.MI_DelimitationOfPeriod.html": {
+    "href": "api/UI.MI_DelimitationOfPeriod.html",
+    "title": "Class MI_DelimitationOfPeriod | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class MI_DelimitationOfPeriod Namespace UI Assembly UI.dll public class MI_DelimitationOfPeriod : MenuItem Inheritance object MenuItem MI_DelimitationOfPeriod Inherited Members MenuItem.description MenuItem.PrintDescription() object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors MI_DelimitationOfPeriod(DateFiles) public MI_DelimitationOfPeriod(DateFiles dateFiles) Parameters dateFiles DateFiles Methods Select() public override void Select()"
+  },
+  "api/UI.MI_GetListFiles.html": {
+    "href": "api/UI.MI_GetListFiles.html",
+    "title": "Class MI_GetListFiles | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class MI_GetListFiles Namespace UI Assembly UI.dll public class MI_GetListFiles : MenuItem Inheritance object MenuItem MI_GetListFiles Inherited Members MenuItem.description MenuItem.PrintDescription() object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors MI_GetListFiles(DateFiles, List<string>) public MI_GetListFiles(DateFiles dateFiles, List<string> listParsingErrors) Parameters dateFiles DateFiles listParsingErrors List<string> Methods Select() public override void Select()"
+  },
+  "api/UI.MI_ProgramСоmpletion.html": {
+    "href": "api/UI.MI_ProgramСоmpletion.html",
+    "title": "Class MI_ProgramСоmpletion | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class MI_ProgramСоmpletion Namespace UI Assembly UI.dll public class MI_ProgramСоmpletion : MenuItem Inheritance object MenuItem MI_ProgramСоmpletion Inherited Members MenuItem.description MenuItem.PrintDescription() object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors MI_ProgramСоmpletion(AppState) public MI_ProgramСоmpletion(AppState appContinue) Parameters appContinue AppState Methods Select() public override void Select()"
+  },
+  "api/UI.MenuItem.html": {
+    "href": "api/UI.MenuItem.html",
+    "title": "Class MenuItem | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class MenuItem Namespace UI Assembly UI.dll public abstract class MenuItem Inheritance object MenuItem Derived MI_DelimitationOfPeriod MI_GetListFiles MI_ProgramСоmpletion Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors MenuItem(string) public MenuItem(string description) Parameters description string Fields description protected string description Field Value string Methods PrintDescription() public string PrintDescription() Returns string Select() public abstract void Select()"
+  },
+  "api/UI.html": {
+    "href": "api/UI.html",
+    "title": "Namespace UI | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Namespace UI Classes AppState MenuItem MI_DelimitationOfPeriod MI_GetListFiles MI_ProgramСоmpletion"
+  },
+  "api/pis_laba_1.BL.FileParse.html": {
+    "href": "api/pis_laba_1.BL.FileParse.html",
+    "title": "Class FileParse | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class FileParse Namespace pis_laba_1.BL Assembly Parser.dll public class FileParse Inheritance object FileParse Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors FileParse(DateFiles) public FileParse(DateFiles currentDatabase) Parameters currentDatabase DateFiles Methods parsingOfFile(string) public void parsingOfFile(string path) Parameters path string sendErrorsToUi() public List<string> sendErrorsToUi() Returns List<string>"
+  },
+  "api/pis_laba_1.BL.html": {
+    "href": "api/pis_laba_1.BL.html",
+    "title": "Namespace pis_laba_1.BL | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Namespace pis_laba_1.BL Classes FileParse"
+  },
+  "api/pis_laba_1.Data.DateFiles.html": {
+    "href": "api/pis_laba_1.Data.DateFiles.html",
+    "title": "Class DateFiles | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class DateFiles Namespace pis_laba_1.Data Assembly Data.dll public class DateFiles Inheritance object DateFiles Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Properties allFilesForShow public List<DateFile> allFilesForShow { get; } Property Value List<DateFile> Methods addFileToDB(DateFile) public void addFileToDB(DateFile newFile) Parameters newFile DateFile clearBD() public void clearBD() ereseRange(DateTime, DateTime) public void ereseRange(DateTime from, DateTime to) Parameters from DateTime to DateTime"
+  },
+  "api/pis_laba_1.Data.html": {
+    "href": "api/pis_laba_1.Data.html",
+    "title": "Namespace pis_laba_1.Data | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Namespace pis_laba_1.Data Classes DateFiles"
+  },
+  "api/pis_laba_1.DateFile.html": {
+    "href": "api/pis_laba_1.DateFile.html",
+    "title": "Class DateFile | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class DateFile Namespace pis_laba_1 Assembly Model.dll public class DateFile Inheritance object DateFile Derived DateImageFile DateVideoFile Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Fields _sizeFile protected int _sizeFile Field Value int _timeCreatedFile protected DateTime _timeCreatedFile Field Value DateTime fileName public string fileName Field Value string Properties sizeFile public int sizeFile { get; } Property Value int timeCreatedFile public DateTime timeCreatedFile { get; } Property Value DateTime Methods parsWithFile(string, int, DateTime) public virtual void parsWithFile(string parsFileName, int parsFileSize, DateTime parsTimeCreatedFile) Parameters parsFileName string parsFileSize int parsTimeCreatedFile DateTime toString() public virtual string toString() Returns string"
+  },
+  "api/pis_laba_1.DateImageFile.html": {
+    "href": "api/pis_laba_1.DateImageFile.html",
+    "title": "Class DateImageFile | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class DateImageFile Namespace pis_laba_1 Assembly Model.dll public class DateImageFile : DateFile Inheritance object DateFile DateImageFile Inherited Members DateFile.fileName DateFile._timeCreatedFile DateFile.timeCreatedFile DateFile._sizeFile DateFile.sizeFile DateFile.parsWithFile(string, int, DateTime) object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Properties heightImage public int heightImage { get; set; } Property Value int widthImage public int widthImage { get; set; } Property Value int Methods parsWithImageFile(string, int, DateTime, int, int) public void parsWithImageFile(string parsFileName, int parsFileSize, DateTime parsTimeCreatedFile, int pathWidthImage, int pathHeightImage) Parameters parsFileName string parsFileSize int parsTimeCreatedFile DateTime pathWidthImage int pathHeightImage int toString() public override string toString() Returns string"
+  },
+  "api/pis_laba_1.DateVideoFile.html": {
+    "href": "api/pis_laba_1.DateVideoFile.html",
+    "title": "Class DateVideoFile | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class DateVideoFile Namespace pis_laba_1 Assembly Model.dll public class DateVideoFile : DateFile Inheritance object DateFile DateVideoFile Inherited Members DateFile.fileName DateFile._timeCreatedFile DateFile.timeCreatedFile DateFile._sizeFile DateFile.sizeFile DateFile.parsWithFile(string, int, DateTime) object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Properties fps public int fps { get; set; } Property Value int Methods parsWihtVideoFile(string, int, DateTime, int) public void parsWihtVideoFile(string parsFileName, int parsFileSize, DateTime parsTimeCreatedFile, int parsFps) Parameters parsFileName string parsFileSize int parsTimeCreatedFile DateTime parsFps int toString() public override string toString() Returns string"
+  },
+  "api/pis_laba_1.Program.html": {
+    "href": "api/pis_laba_1.Program.html",
+    "title": "Class Program | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class Program Namespace pis_laba_1 Assembly pis_laba_1.dll public class Program Inheritance object Program Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString()"
+  },
+  "api/pis_laba_1.UI.ConsoleUI.html": {
+    "href": "api/pis_laba_1.UI.ConsoleUI.html",
+    "title": "Class ConsoleUI | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Class ConsoleUI Namespace pis_laba_1.UI Assembly UI.dll public class ConsoleUI Inheritance object ConsoleUI Inherited Members object.Equals(object) object.Equals(object, object) object.GetHashCode() object.GetType() object.MemberwiseClone() object.ReferenceEquals(object, object) object.ToString() Constructors ConsoleUI(DateFiles, List<string>) public ConsoleUI(DateFiles dateFiles, List<string> listParsingErrors) Parameters dateFiles DateFiles listParsingErrors List<string> Fields appContinue public AppState appContinue Field Value AppState Methods printException(Exception) public void printException(Exception ex) Parameters ex Exception rendring() public void rendring() Run() public void Run()"
+  },
+  "api/pis_laba_1.UI.html": {
+    "href": "api/pis_laba_1.UI.html",
+    "title": "Namespace pis_laba_1.UI | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Namespace pis_laba_1.UI Classes ConsoleUI"
+  },
+  "api/pis_laba_1.html": {
+    "href": "api/pis_laba_1.html",
+    "title": "Namespace pis_laba_1 | Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Namespace pis_laba_1 Classes DateFile DateImageFile DateVideoFile Program"
+  },
+  "index.html": {
+    "href": "index.html",
+    "title": "| Документация pis_laba_1 — Темляков Егор (КИ25-20б)",
+    "summary": "Менеджер метаданных файлов Автор: Темляков Егор, группа КИ25-20б Консольное приложение на C# (.NET 10.0) с многослойной архитектурой для чтения, парсинга, хранения в памяти и управления записями о файлах различных типов из текстового источника (file.txt)."
+  }
+}
