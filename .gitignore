@@ -10,3 +10,4 @@ publish/
 *.sln.docstates
 TestResults/
 *.diagsession
+*.map
