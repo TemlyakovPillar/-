@@ -1,0 +1,420 @@
+### YamlMime:ManagedReference
+items:
+- uid: UI.MI_ProgramСоmpletion
+  commentId: T:UI.MI_ProgramСоmpletion
+  id: MI_ProgramСоmpletion
+  parent: UI
+  children:
+  - UI.MI_ProgramСоmpletion.#ctor(UI.AppState)
+  - UI.MI_ProgramСоmpletion.Select
+  langs:
+  - csharp
+  - vb
+  name: MI_ProgramСоmpletion
+  nameWithType: MI_ProgramСоmpletion
+  fullName: UI.MI_ProgramСоmpletion
+  type: Class
+  source:
+    remote:
+      path: pis_laba_1/UI/MenuItem.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: MI_ProgramСоmpletion
+    path: pis_laba_1/UI/MenuItem.cs
+    startLine: 52
+  assemblies:
+  - UI
+  namespace: UI
+  syntax:
+    content: 'public class MI_ProgramСоmpletion : MenuItem'
+    content.vb: Public Class MI_ProgramСоmpletion Inherits MenuItem
+  inheritance:
+  - System.Object
+  - UI.MenuItem
+  inheritedMembers:
+  - UI.MenuItem.description
+  - UI.MenuItem.PrintDescription
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: UI.MI_ProgramСоmpletion.#ctor(UI.AppState)
+  commentId: M:UI.MI_ProgramСоmpletion.#ctor(UI.AppState)
+  id: '#ctor(UI.AppState)'
+  parent: UI.MI_ProgramСоmpletion
+  langs:
+  - csharp
+  - vb
+  name: MI_ProgramСоmpletion(AppState)
+  nameWithType: MI_ProgramСоmpletion.MI_ProgramСоmpletion(AppState)
+  fullName: UI.MI_ProgramСоmpletion.MI_ProgramСоmpletion(UI.AppState)
+  type: Constructor
+  source:
+    remote:
+      path: pis_laba_1/UI/MenuItem.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: .ctor
+    path: pis_laba_1/UI/MenuItem.cs
+    startLine: 55
+  assemblies:
+  - UI
+  namespace: UI
+  syntax:
+    content: public MI_ProgramСоmpletion(AppState appContinue)
+    parameters:
+    - id: appContinue
+      type: UI.AppState
+    content.vb: Public Sub New(appContinue As AppState)
+  overload: UI.MI_ProgramСоmpletion.#ctor*
+  nameWithType.vb: MI_ProgramСоmpletion.New(AppState)
+  fullName.vb: UI.MI_ProgramСоmpletion.New(UI.AppState)
+  name.vb: New(AppState)
+- uid: UI.MI_ProgramСоmpletion.Select
+  commentId: M:UI.MI_ProgramСоmpletion.Select
+  id: Select
+  parent: UI.MI_ProgramСоmpletion
+  langs:
+  - csharp
+  - vb
+  name: Select()
+  nameWithType: MI_ProgramСоmpletion.Select()
+  fullName: UI.MI_ProgramСоmpletion.Select()
+  type: Method
+  source:
+    remote:
+      path: pis_laba_1/UI/MenuItem.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: Select
+    path: pis_laba_1/UI/MenuItem.cs
+    startLine: 61
+  assemblies:
+  - UI
+  namespace: UI
+  example: []
+  syntax:
+    content: public override void Select()
+    content.vb: Public Overrides Sub [Select]()
+  overridden: UI.MenuItem.Select
+  overload: UI.MI_ProgramСоmpletion.Select*
+references:
+- uid: UI
+  commentId: N:UI
+  name: UI
+  nameWithType: UI
+  fullName: UI
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UI.MenuItem
+  commentId: T:UI.MenuItem
+  parent: UI
+  href: UI.MenuItem.html
+  name: MenuItem
+  nameWithType: MenuItem
+  fullName: UI.MenuItem
+- uid: UI.MenuItem.description
+  commentId: F:UI.MenuItem.description
+  parent: UI.MenuItem
+  href: UI.MenuItem.html#UI_MenuItem_description
+  name: description
+  nameWithType: MenuItem.description
+  fullName: UI.MenuItem.description
+- uid: UI.MenuItem.PrintDescription
+  commentId: M:UI.MenuItem.PrintDescription
+  parent: UI.MenuItem
+  href: UI.MenuItem.html#UI_MenuItem_PrintDescription
+  name: PrintDescription()
+  nameWithType: MenuItem.PrintDescription()
+  fullName: UI.MenuItem.PrintDescription()
+  spec.csharp:
+  - uid: UI.MenuItem.PrintDescription
+    name: PrintDescription
+    href: UI.MenuItem.html#UI_MenuItem_PrintDescription
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UI.MenuItem.PrintDescription
+    name: PrintDescription
+    href: UI.MenuItem.html#UI_MenuItem_PrintDescription
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UI.MI_ProgramСоmpletion.#ctor*
+  commentId: Overload:UI.MI_ProgramСоmpletion.#ctor
+  href: UI.MI_ProgramСоmpletion.html#UI_MI_ProgramСоmpletion__ctor_UI_AppState_
+  name: MI_ProgramСоmpletion
+  nameWithType: MI_ProgramСоmpletion.MI_ProgramСоmpletion
+  fullName: UI.MI_ProgramСоmpletion.MI_ProgramСоmpletion
+  nameWithType.vb: MI_ProgramСоmpletion.New
+  fullName.vb: UI.MI_ProgramСоmpletion.New
+  name.vb: New
+- uid: UI.AppState
+  commentId: T:UI.AppState
+  parent: UI
+  href: UI.AppState.html
+  name: AppState
+  nameWithType: AppState
+  fullName: UI.AppState
+- uid: UI.MenuItem.Select
+  commentId: M:UI.MenuItem.Select
+  parent: UI.MenuItem
+  href: UI.MenuItem.html#UI_MenuItem_Select
+  name: Select()
+  nameWithType: MenuItem.Select()
+  fullName: UI.MenuItem.Select()
+  spec.csharp:
+  - uid: UI.MenuItem.Select
+    name: Select
+    href: UI.MenuItem.html#UI_MenuItem_Select
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UI.MenuItem.Select
+    name: Select
+    href: UI.MenuItem.html#UI_MenuItem_Select
+  - name: (
+  - name: )
+- uid: UI.MI_ProgramСоmpletion.Select*
+  commentId: Overload:UI.MI_ProgramСоmpletion.Select
+  href: UI.MI_ProgramСоmpletion.html#UI_MI_ProgramСоmpletion_Select
+  name: Select
+  nameWithType: MI_ProgramСоmpletion.Select
+  fullName: UI.MI_ProgramСоmpletion.Select

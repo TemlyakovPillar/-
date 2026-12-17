@@ -9,3 +9,5 @@ publish/
 *.userosscache
 *.sln.docstates
 TestResults/
+*.diagsession
+_site/

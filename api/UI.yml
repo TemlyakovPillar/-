@@ -1,0 +1,58 @@
+### YamlMime:ManagedReference
+items:
+- uid: UI
+  commentId: N:UI
+  id: UI
+  children:
+  - UI.AppState
+  - UI.MenuItem
+  - UI.MI_DelimitationOfPeriod
+  - UI.MI_GetListFiles
+  - UI.MI_ProgramСоmpletion
+  langs:
+  - csharp
+  - vb
+  name: UI
+  nameWithType: UI
+  fullName: UI
+  type: Namespace
+  assemblies:
+  - UI
+references:
+- uid: UI.AppState
+  commentId: T:UI.AppState
+  parent: UI
+  href: UI.AppState.html
+  name: AppState
+  nameWithType: AppState
+  fullName: UI.AppState
+- uid: UI.MenuItem
+  commentId: T:UI.MenuItem
+  parent: UI
+  href: UI.MenuItem.html
+  name: MenuItem
+  nameWithType: MenuItem
+  fullName: UI.MenuItem
+- uid: UI.MI_GetListFiles
+  commentId: T:UI.MI_GetListFiles
+  href: UI.MI_GetListFiles.html
+  name: MI_GetListFiles
+  nameWithType: MI_GetListFiles
+  fullName: UI.MI_GetListFiles
+- uid: UI.MI_DelimitationOfPeriod
+  commentId: T:UI.MI_DelimitationOfPeriod
+  href: UI.MI_DelimitationOfPeriod.html
+  name: MI_DelimitationOfPeriod
+  nameWithType: MI_DelimitationOfPeriod
+  fullName: UI.MI_DelimitationOfPeriod
+- uid: UI.MI_ProgramСоmpletion
+  commentId: T:UI.MI_ProgramСоmpletion
+  href: UI.MI_ProgramСоmpletion.html
+  name: MI_ProgramСоmpletion
+  nameWithType: MI_ProgramСоmpletion
+  fullName: UI.MI_ProgramСоmpletion
+- uid: UI
+  commentId: N:UI
+  name: UI
+  nameWithType: UI
+  fullName: UI

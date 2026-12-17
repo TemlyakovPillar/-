@@ -1,0 +1,69 @@
+### YamlMime:TableOfContent
+items:
+- uid: ModulesTests
+  name: ModulesTests
+  type: Namespace
+  items:
+  - uid: ModulesTests.FileParseTests
+    name: FileParseTests
+    type: Class
+  - uid: ModulesTests.UtilitesTests
+    name: UtilitesTests
+    type: Class
+- uid: pis_laba_1
+  name: pis_laba_1
+  type: Namespace
+  items:
+  - uid: pis_laba_1.DateFile
+    name: DateFile
+    type: Class
+  - uid: pis_laba_1.DateImageFile
+    name: DateImageFile
+    type: Class
+  - uid: pis_laba_1.DateVideoFile
+    name: DateVideoFile
+    type: Class
+  - uid: pis_laba_1.Program
+    name: Program
+    type: Class
+- uid: pis_laba_1.BL
+  name: pis_laba_1.BL
+  type: Namespace
+  items:
+  - uid: pis_laba_1.BL.FileParse
+    name: FileParse
+    type: Class
+- uid: pis_laba_1.Data
+  name: pis_laba_1.Data
+  type: Namespace
+  items:
+  - uid: pis_laba_1.Data.DateFiles
+    name: DateFiles
+    type: Class
+- uid: pis_laba_1.UI
+  name: pis_laba_1.UI
+  type: Namespace
+  items:
+  - uid: pis_laba_1.UI.ConsoleUI
+    name: ConsoleUI
+    type: Class
+- uid: UI
+  name: UI
+  type: Namespace
+  items:
+  - uid: UI.AppState
+    name: AppState
+    type: Class
+  - uid: UI.MenuItem
+    name: MenuItem
+    type: Class
+  - uid: UI.MI_DelimitationOfPeriod
+    name: MI_DelimitationOfPeriod
+    type: Class
+  - uid: UI.MI_GetListFiles
+    name: MI_GetListFiles
+    type: Class
+  - uid: UI.MI_ProgramСоmpletion
+    name: MI_ProgramСоmpletion
+    type: Class
+memberLayout: SamePage

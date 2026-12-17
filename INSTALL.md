@@ -29,3 +29,14 @@ dotnet publish pis_laba_1/pis_laba_1/pis_laba_1.csproj -c Release -r win-x64 -p:
 
 Путь к готовому `.exe`:
 `pis_laba_1/pis_laba_1/bin/Release/net10.0/win-x64/publish/pis_laba_1.exe`
+
+### 4. Автоматическая генерация документации (DocFX)
+Установка генератора (однократно):
+```powershell
+dotnet tool install -g docfx
+```
+
+Сборка документации и запуск локального веб-сервера просмотра:
+```powershell
+docfx docfx.json --serve
+```

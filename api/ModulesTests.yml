@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: ModulesTests
+  commentId: N:ModulesTests
+  id: ModulesTests
+  children:
+  - ModulesTests.FileParseTests
+  - ModulesTests.UtilitesTests
+  langs:
+  - csharp
+  - vb
+  name: ModulesTests
+  nameWithType: ModulesTests
+  fullName: ModulesTests
+  type: Namespace
+  assemblies:
+  - ModulesTests
+references:
+- uid: ModulesTests.UtilitesTests
+  commentId: T:ModulesTests.UtilitesTests
+  href: ModulesTests.UtilitesTests.html
+  name: UtilitesTests
+  nameWithType: UtilitesTests
+  fullName: ModulesTests.UtilitesTests
+- uid: ModulesTests.FileParseTests
+  commentId: T:ModulesTests.FileParseTests
+  href: ModulesTests.FileParseTests.html
+  name: FileParseTests
+  nameWithType: FileParseTests
+  fullName: ModulesTests.FileParseTests

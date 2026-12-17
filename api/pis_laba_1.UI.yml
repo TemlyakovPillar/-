@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: pis_laba_1.UI
+  commentId: N:pis_laba_1.UI
+  id: pis_laba_1.UI
+  children:
+  - pis_laba_1.UI.ConsoleUI
+  langs:
+  - csharp
+  - vb
+  name: pis_laba_1.UI
+  nameWithType: pis_laba_1.UI
+  fullName: pis_laba_1.UI
+  type: Namespace
+  assemblies:
+  - UI
+references:
+- uid: pis_laba_1.UI.ConsoleUI
+  commentId: T:pis_laba_1.UI.ConsoleUI
+  href: pis_laba_1.UI.ConsoleUI.html
+  name: ConsoleUI
+  nameWithType: ConsoleUI
+  fullName: pis_laba_1.UI.ConsoleUI

@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: pis_laba_1.BL
+  commentId: N:pis_laba_1.BL
+  id: pis_laba_1.BL
+  children:
+  - pis_laba_1.BL.FileParse
+  langs:
+  - csharp
+  - vb
+  name: pis_laba_1.BL
+  nameWithType: pis_laba_1.BL
+  fullName: pis_laba_1.BL
+  type: Namespace
+  assemblies:
+  - Parser
+references:
+- uid: pis_laba_1.BL.FileParse
+  commentId: T:pis_laba_1.BL.FileParse
+  href: pis_laba_1.BL.FileParse.html
+  name: FileParse
+  nameWithType: FileParse
+  fullName: pis_laba_1.BL.FileParse

@@ -1,0 +1,560 @@
+### YamlMime:ManagedReference
+items:
+- uid: pis_laba_1.Data.DateFiles
+  commentId: T:pis_laba_1.Data.DateFiles
+  id: DateFiles
+  parent: pis_laba_1.Data
+  children:
+  - pis_laba_1.Data.DateFiles.addFileToDB(pis_laba_1.DateFile)
+  - pis_laba_1.Data.DateFiles.allFilesForShow
+  - pis_laba_1.Data.DateFiles.clearBD
+  - pis_laba_1.Data.DateFiles.ereseRange(System.DateTime,System.DateTime)
+  langs:
+  - csharp
+  - vb
+  name: DateFiles
+  nameWithType: DateFiles
+  fullName: pis_laba_1.Data.DateFiles
+  type: Class
+  source:
+    remote:
+      path: pis_laba_1/Data/DateFiles.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: DateFiles
+    path: pis_laba_1/Data/DateFiles.cs
+    startLine: 6
+  assemblies:
+  - Data
+  namespace: pis_laba_1.Data
+  syntax:
+    content: public class DateFiles
+    content.vb: Public Class DateFiles
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: pis_laba_1.Data.DateFiles.allFilesForShow
+  commentId: P:pis_laba_1.Data.DateFiles.allFilesForShow
+  id: allFilesForShow
+  parent: pis_laba_1.Data.DateFiles
+  langs:
+  - csharp
+  - vb
+  name: allFilesForShow
+  nameWithType: DateFiles.allFilesForShow
+  fullName: pis_laba_1.Data.DateFiles.allFilesForShow
+  type: Property
+  source:
+    remote:
+      path: pis_laba_1/Data/DateFiles.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: allFilesForShow
+    path: pis_laba_1/Data/DateFiles.cs
+    startLine: 10
+  assemblies:
+  - Data
+  namespace: pis_laba_1.Data
+  syntax:
+    content: public List<DateFile> allFilesForShow { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{pis_laba_1.DateFile}
+    content.vb: Public ReadOnly Property allFilesForShow As List(Of DateFile)
+  overload: pis_laba_1.Data.DateFiles.allFilesForShow*
+- uid: pis_laba_1.Data.DateFiles.addFileToDB(pis_laba_1.DateFile)
+  commentId: M:pis_laba_1.Data.DateFiles.addFileToDB(pis_laba_1.DateFile)
+  id: addFileToDB(pis_laba_1.DateFile)
+  parent: pis_laba_1.Data.DateFiles
+  langs:
+  - csharp
+  - vb
+  name: addFileToDB(DateFile)
+  nameWithType: DateFiles.addFileToDB(DateFile)
+  fullName: pis_laba_1.Data.DateFiles.addFileToDB(pis_laba_1.DateFile)
+  type: Method
+  source:
+    remote:
+      path: pis_laba_1/Data/DateFiles.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: addFileToDB
+    path: pis_laba_1/Data/DateFiles.cs
+    startLine: 12
+  assemblies:
+  - Data
+  namespace: pis_laba_1.Data
+  syntax:
+    content: public void addFileToDB(DateFile newFile)
+    parameters:
+    - id: newFile
+      type: pis_laba_1.DateFile
+    content.vb: Public Sub addFileToDB(newFile As DateFile)
+  overload: pis_laba_1.Data.DateFiles.addFileToDB*
+- uid: pis_laba_1.Data.DateFiles.ereseRange(System.DateTime,System.DateTime)
+  commentId: M:pis_laba_1.Data.DateFiles.ereseRange(System.DateTime,System.DateTime)
+  id: ereseRange(System.DateTime,System.DateTime)
+  parent: pis_laba_1.Data.DateFiles
+  langs:
+  - csharp
+  - vb
+  name: ereseRange(DateTime, DateTime)
+  nameWithType: DateFiles.ereseRange(DateTime, DateTime)
+  fullName: pis_laba_1.Data.DateFiles.ereseRange(System.DateTime, System.DateTime)
+  type: Method
+  source:
+    remote:
+      path: pis_laba_1/Data/DateFiles.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: ereseRange
+    path: pis_laba_1/Data/DateFiles.cs
+    startLine: 17
+  assemblies:
+  - Data
+  namespace: pis_laba_1.Data
+  syntax:
+    content: public void ereseRange(DateTime from, DateTime to)
+    parameters:
+    - id: from
+      type: System.DateTime
+    - id: to
+      type: System.DateTime
+    content.vb: Public Sub ereseRange(from As Date, [to] As Date)
+  overload: pis_laba_1.Data.DateFiles.ereseRange*
+  nameWithType.vb: DateFiles.ereseRange(Date, Date)
+  fullName.vb: pis_laba_1.Data.DateFiles.ereseRange(Date, Date)
+  name.vb: ereseRange(Date, Date)
+- uid: pis_laba_1.Data.DateFiles.clearBD
+  commentId: M:pis_laba_1.Data.DateFiles.clearBD
+  id: clearBD
+  parent: pis_laba_1.Data.DateFiles
+  langs:
+  - csharp
+  - vb
+  name: clearBD()
+  nameWithType: DateFiles.clearBD()
+  fullName: pis_laba_1.Data.DateFiles.clearBD()
+  type: Method
+  source:
+    remote:
+      path: pis_laba_1/Data/DateFiles.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: clearBD
+    path: pis_laba_1/Data/DateFiles.cs
+    startLine: 32
+  assemblies:
+  - Data
+  namespace: pis_laba_1.Data
+  syntax:
+    content: public void clearBD()
+    content.vb: Public Sub clearBD()
+  overload: pis_laba_1.Data.DateFiles.clearBD*
+references:
+- uid: pis_laba_1.Data
+  commentId: N:pis_laba_1.Data
+  name: pis_laba_1.Data
+  nameWithType: pis_laba_1.Data
+  fullName: pis_laba_1.Data
+  spec.csharp:
+  - uid: pis_laba_1
+    name: pis_laba_1
+  - name: .
+  - uid: pis_laba_1.Data
+    name: Data
+  spec.vb:
+  - uid: pis_laba_1
+    name: pis_laba_1
+  - name: .
+  - uid: pis_laba_1.Data
+    name: Data
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: pis_laba_1.Data.DateFiles.allFilesForShow*
+  commentId: Overload:pis_laba_1.Data.DateFiles.allFilesForShow
+  href: pis_laba_1.Data.DateFiles.html#pis_laba_1_Data_DateFiles_allFilesForShow
+  name: allFilesForShow
+  nameWithType: DateFiles.allFilesForShow
+  fullName: pis_laba_1.Data.DateFiles.allFilesForShow
+- uid: System.Collections.Generic.List{pis_laba_1.DateFile}
+  commentId: T:System.Collections.Generic.List{pis_laba_1.DateFile}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<DateFile>
+  nameWithType: List<DateFile>
+  fullName: System.Collections.Generic.List<pis_laba_1.DateFile>
+  nameWithType.vb: List(Of DateFile)
+  fullName.vb: System.Collections.Generic.List(Of pis_laba_1.DateFile)
+  name.vb: List(Of DateFile)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: pis_laba_1.DateFile
+    name: DateFile
+    href: pis_laba_1.DateFile.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: pis_laba_1.DateFile
+    name: DateFile
+    href: pis_laba_1.DateFile.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: pis_laba_1.Data.DateFiles.addFileToDB*
+  commentId: Overload:pis_laba_1.Data.DateFiles.addFileToDB
+  href: pis_laba_1.Data.DateFiles.html#pis_laba_1_Data_DateFiles_addFileToDB_pis_laba_1_DateFile_
+  name: addFileToDB
+  nameWithType: DateFiles.addFileToDB
+  fullName: pis_laba_1.Data.DateFiles.addFileToDB
+- uid: pis_laba_1.DateFile
+  commentId: T:pis_laba_1.DateFile
+  parent: pis_laba_1
+  href: pis_laba_1.DateFile.html
+  name: DateFile
+  nameWithType: DateFile
+  fullName: pis_laba_1.DateFile
+- uid: pis_laba_1
+  commentId: N:pis_laba_1
+  name: pis_laba_1
+  nameWithType: pis_laba_1
+  fullName: pis_laba_1
+- uid: pis_laba_1.Data.DateFiles.ereseRange*
+  commentId: Overload:pis_laba_1.Data.DateFiles.ereseRange
+  href: pis_laba_1.Data.DateFiles.html#pis_laba_1_Data_DateFiles_ereseRange_System_DateTime_System_DateTime_
+  name: ereseRange
+  nameWithType: DateFiles.ereseRange
+  fullName: pis_laba_1.Data.DateFiles.ereseRange
+- uid: System.DateTime
+  commentId: T:System.DateTime
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.datetime
+  name: DateTime
+  nameWithType: DateTime
+  fullName: System.DateTime
+  nameWithType.vb: Date
+  fullName.vb: Date
+  name.vb: Date
+- uid: pis_laba_1.Data.DateFiles.clearBD*
+  commentId: Overload:pis_laba_1.Data.DateFiles.clearBD
+  href: pis_laba_1.Data.DateFiles.html#pis_laba_1_Data_DateFiles_clearBD
+  name: clearBD
+  nameWithType: DateFiles.clearBD
+  fullName: pis_laba_1.Data.DateFiles.clearBD

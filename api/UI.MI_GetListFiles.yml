@@ -1,0 +1,539 @@
+### YamlMime:ManagedReference
+items:
+- uid: UI.MI_GetListFiles
+  commentId: T:UI.MI_GetListFiles
+  id: MI_GetListFiles
+  parent: UI
+  children:
+  - UI.MI_GetListFiles.#ctor(pis_laba_1.Data.DateFiles,System.Collections.Generic.List{System.String})
+  - UI.MI_GetListFiles.Select
+  langs:
+  - csharp
+  - vb
+  name: MI_GetListFiles
+  nameWithType: MI_GetListFiles
+  fullName: UI.MI_GetListFiles
+  type: Class
+  source:
+    remote:
+      path: pis_laba_1/UI/MenuItem.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: MI_GetListFiles
+    path: pis_laba_1/UI/MenuItem.cs
+    startLine: 19
+  assemblies:
+  - UI
+  namespace: UI
+  syntax:
+    content: 'public class MI_GetListFiles : MenuItem'
+    content.vb: Public Class MI_GetListFiles Inherits MenuItem
+  inheritance:
+  - System.Object
+  - UI.MenuItem
+  inheritedMembers:
+  - UI.MenuItem.description
+  - UI.MenuItem.PrintDescription
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: UI.MI_GetListFiles.#ctor(pis_laba_1.Data.DateFiles,System.Collections.Generic.List{System.String})
+  commentId: M:UI.MI_GetListFiles.#ctor(pis_laba_1.Data.DateFiles,System.Collections.Generic.List{System.String})
+  id: '#ctor(pis_laba_1.Data.DateFiles,System.Collections.Generic.List{System.String})'
+  parent: UI.MI_GetListFiles
+  langs:
+  - csharp
+  - vb
+  name: MI_GetListFiles(DateFiles, List<string>)
+  nameWithType: MI_GetListFiles.MI_GetListFiles(DateFiles, List<string>)
+  fullName: UI.MI_GetListFiles.MI_GetListFiles(pis_laba_1.Data.DateFiles, System.Collections.Generic.List<string>)
+  type: Constructor
+  source:
+    remote:
+      path: pis_laba_1/UI/MenuItem.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: .ctor
+    path: pis_laba_1/UI/MenuItem.cs
+    startLine: 23
+  assemblies:
+  - UI
+  namespace: UI
+  syntax:
+    content: public MI_GetListFiles(DateFiles dateFiles, List<string> listParsingErrors)
+    parameters:
+    - id: dateFiles
+      type: pis_laba_1.Data.DateFiles
+    - id: listParsingErrors
+      type: System.Collections.Generic.List{System.String}
+    content.vb: Public Sub New(dateFiles As DateFiles, listParsingErrors As List(Of String))
+  overload: UI.MI_GetListFiles.#ctor*
+  nameWithType.vb: MI_GetListFiles.New(DateFiles, List(Of String))
+  fullName.vb: UI.MI_GetListFiles.New(pis_laba_1.Data.DateFiles, System.Collections.Generic.List(Of String))
+  name.vb: New(DateFiles, List(Of String))
+- uid: UI.MI_GetListFiles.Select
+  commentId: M:UI.MI_GetListFiles.Select
+  id: Select
+  parent: UI.MI_GetListFiles
+  langs:
+  - csharp
+  - vb
+  name: Select()
+  nameWithType: MI_GetListFiles.Select()
+  fullName: UI.MI_GetListFiles.Select()
+  type: Method
+  source:
+    remote:
+      path: pis_laba_1/UI/MenuItem.cs
+      branch: main
+      repo: https://github.com/TemlyakovPillar/-.git
+    id: Select
+    path: pis_laba_1/UI/MenuItem.cs
+    startLine: 28
+  assemblies:
+  - UI
+  namespace: UI
+  example: []
+  syntax:
+    content: public override void Select()
+    content.vb: Public Overrides Sub [Select]()
+  overridden: UI.MenuItem.Select
+  overload: UI.MI_GetListFiles.Select*
+references:
+- uid: UI
+  commentId: N:UI
+  name: UI
+  nameWithType: UI
+  fullName: UI
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: UI.MenuItem
+  commentId: T:UI.MenuItem
+  parent: UI
+  href: UI.MenuItem.html
+  name: MenuItem
+  nameWithType: MenuItem
+  fullName: UI.MenuItem
+- uid: UI.MenuItem.description
+  commentId: F:UI.MenuItem.description
+  parent: UI.MenuItem
+  href: UI.MenuItem.html#UI_MenuItem_description
+  name: description
+  nameWithType: MenuItem.description
+  fullName: UI.MenuItem.description
+- uid: UI.MenuItem.PrintDescription
+  commentId: M:UI.MenuItem.PrintDescription
+  parent: UI.MenuItem
+  href: UI.MenuItem.html#UI_MenuItem_PrintDescription
+  name: PrintDescription()
+  nameWithType: MenuItem.PrintDescription()
+  fullName: UI.MenuItem.PrintDescription()
+  spec.csharp:
+  - uid: UI.MenuItem.PrintDescription
+    name: PrintDescription
+    href: UI.MenuItem.html#UI_MenuItem_PrintDescription
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UI.MenuItem.PrintDescription
+    name: PrintDescription
+    href: UI.MenuItem.html#UI_MenuItem_PrintDescription
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: UI.MI_GetListFiles.#ctor*
+  commentId: Overload:UI.MI_GetListFiles.#ctor
+  href: UI.MI_GetListFiles.html#UI_MI_GetListFiles__ctor_pis_laba_1_Data_DateFiles_System_Collections_Generic_List_System_String__
+  name: MI_GetListFiles
+  nameWithType: MI_GetListFiles.MI_GetListFiles
+  fullName: UI.MI_GetListFiles.MI_GetListFiles
+  nameWithType.vb: MI_GetListFiles.New
+  fullName.vb: UI.MI_GetListFiles.New
+  name.vb: New
+- uid: pis_laba_1.Data.DateFiles
+  commentId: T:pis_laba_1.Data.DateFiles
+  parent: pis_laba_1.Data
+  href: pis_laba_1.Data.DateFiles.html
+  name: DateFiles
+  nameWithType: DateFiles
+  fullName: pis_laba_1.Data.DateFiles
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: pis_laba_1.Data
+  commentId: N:pis_laba_1.Data
+  name: pis_laba_1.Data
+  nameWithType: pis_laba_1.Data
+  fullName: pis_laba_1.Data
+  spec.csharp:
+  - uid: pis_laba_1
+    name: pis_laba_1
+  - name: .
+  - uid: pis_laba_1.Data
+    name: Data
+  spec.vb:
+  - uid: pis_laba_1
+    name: pis_laba_1
+  - name: .
+  - uid: pis_laba_1.Data
+    name: Data
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: UI.MenuItem.Select
+  commentId: M:UI.MenuItem.Select
+  parent: UI.MenuItem
+  href: UI.MenuItem.html#UI_MenuItem_Select
+  name: Select()
+  nameWithType: MenuItem.Select()
+  fullName: UI.MenuItem.Select()
+  spec.csharp:
+  - uid: UI.MenuItem.Select
+    name: Select
+    href: UI.MenuItem.html#UI_MenuItem_Select
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: UI.MenuItem.Select
+    name: Select
+    href: UI.MenuItem.html#UI_MenuItem_Select
+  - name: (
+  - name: )
+- uid: UI.MI_GetListFiles.Select*
+  commentId: Overload:UI.MI_GetListFiles.Select
+  href: UI.MI_GetListFiles.html#UI_MI_GetListFiles_Select
+  name: Select
+  nameWithType: MI_GetListFiles.Select
+  fullName: UI.MI_GetListFiles.Select

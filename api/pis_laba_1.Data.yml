@@ -1,0 +1,41 @@
+### YamlMime:ManagedReference
+items:
+- uid: pis_laba_1.Data
+  commentId: N:pis_laba_1.Data
+  id: pis_laba_1.Data
+  children:
+  - pis_laba_1.Data.DateFiles
+  langs:
+  - csharp
+  - vb
+  name: pis_laba_1.Data
+  nameWithType: pis_laba_1.Data
+  fullName: pis_laba_1.Data
+  type: Namespace
+  assemblies:
+  - Data
+references:
+- uid: pis_laba_1.Data.DateFiles
+  commentId: T:pis_laba_1.Data.DateFiles
+  parent: pis_laba_1.Data
+  href: pis_laba_1.Data.DateFiles.html
+  name: DateFiles
+  nameWithType: DateFiles
+  fullName: pis_laba_1.Data.DateFiles
+- uid: pis_laba_1.Data
+  commentId: N:pis_laba_1.Data
+  name: pis_laba_1.Data
+  nameWithType: pis_laba_1.Data
+  fullName: pis_laba_1.Data
+  spec.csharp:
+  - uid: pis_laba_1
+    name: pis_laba_1
+  - name: .
+  - uid: pis_laba_1.Data
+    name: Data
+  spec.vb:
+  - uid: pis_laba_1
+    name: pis_laba_1
+  - name: .
+  - uid: pis_laba_1.Data
+    name: Data

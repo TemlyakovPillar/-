@@ -1,0 +1,6 @@
+- name: Главная
+  href: index.md
+- name: Установка и сборка
+  href: INSTALL.md
+- name: Справочник API
+  href: api/
